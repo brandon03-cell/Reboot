@@ -1,0 +1,1094 @@
+[
+ {
+  "cp": "41001",
+  "municipio": "Sevilla",
+  "lat": 37.3885,
+  "lon": -5.9977,
+  "km": 11.0
+ },
+ {
+  "cp": "41002",
+  "municipio": "Sevilla",
+  "lat": 37.3981,
+  "lon": -5.9958,
+  "km": 9.9
+ },
+ {
+  "cp": "41003",
+  "municipio": "Sevilla",
+  "lat": 37.3949,
+  "lon": -5.9876,
+  "km": 10.2
+ },
+ {
+  "cp": "41004",
+  "municipio": "Sevilla",
+  "lat": 37.3877,
+  "lon": -5.9905,
+  "km": 11.0
+ },
+ {
+  "cp": "41005",
+  "municipio": "Sevilla",
+  "lat": 37.3813,
+  "lon": -5.9654,
+  "km": 11.8
+ },
+ {
+  "cp": "41006",
+  "municipio": "Sevilla",
+  "lat": 37.3739,
+  "lon": -5.9489,
+  "km": 12.9
+ },
+ {
+  "cp": "41007",
+  "municipio": "Sevilla",
+  "lat": 37.3983,
+  "lon": -5.9583,
+  "km": 10.0
+ },
+ {
+  "cp": "41008",
+  "municipio": "Sevilla",
+  "lat": 37.4031,
+  "lon": -5.9749,
+  "km": 9.3
+ },
+ {
+  "cp": "41009",
+  "municipio": "Sevilla",
+  "lat": 37.4071,
+  "lon": -5.9842,
+  "km": 8.8
+ },
+ {
+  "cp": "41010",
+  "municipio": "Sevilla",
+  "lat": 37.3818,
+  "lon": -6.0071,
+  "km": 11.9
+ },
+ {
+  "cp": "41011",
+  "municipio": "Sevilla",
+  "lat": 37.3744,
+  "lon": -6.0008,
+  "km": 12.6
+ },
+ {
+  "cp": "41012",
+  "municipio": "Sevilla",
+  "lat": 37.3548,
+  "lon": -5.9848,
+  "km": 14.7
+ },
+ {
+  "cp": "41013",
+  "municipio": "Sevilla",
+  "lat": 37.3656,
+  "lon": -5.9751,
+  "km": 13.5
+ },
+ {
+  "cp": "41014",
+  "municipio": "Sevilla",
+  "lat": 37.3824,
+  "lon": -5.9761,
+  "km": 11.6
+ },
+ {
+  "cp": "41015",
+  "municipio": "Sevilla",
+  "lat": 37.4211,
+  "lon": -5.9772,
+  "km": 7.3
+ },
+ {
+  "cp": "41016",
+  "municipio": "Sevilla",
+  "lat": 37.384,
+  "lon": -5.9116,
+  "km": 13.0
+ },
+ {
+  "cp": "41017",
+  "municipio": "Sevilla",
+  "lat": 37.3845,
+  "lon": -5.8991,
+  "km": 13.5
+ },
+ {
+  "cp": "41018",
+  "municipio": "Sevilla",
+  "lat": 37.3847,
+  "lon": -5.9788,
+  "km": 11.3
+ },
+ {
+  "cp": "41019",
+  "municipio": "Sevilla",
+  "lat": 37.41,
+  "lon": -5.9254,
+  "km": 9.9
+ },
+ {
+  "cp": "41020",
+  "municipio": "Sevilla",
+  "lat": 37.4005,
+  "lon": -5.93,
+  "km": 10.6
+ },
+ {
+  "cp": "41070",
+  "municipio": "Sevilla",
+  "lat": 37.3824,
+  "lon": -5.9761,
+  "km": 11.6
+ },
+ {
+  "cp": "41071",
+  "municipio": "Sevilla",
+  "lat": 37.3824,
+  "lon": -5.9761,
+  "km": 11.6
+ },
+ {
+  "cp": "41080",
+  "municipio": "Sevilla",
+  "lat": 37.3824,
+  "lon": -5.9761,
+  "km": 11.6
+ },
+ {
+  "cp": "41089",
+  "municipio": "Dos Hermanas",
+  "lat": 37.2829,
+  "lon": -5.9209,
+  "km": 23.3
+ },
+ {
+  "cp": "41092",
+  "municipio": "Sevilla",
+  "lat": 37.4079,
+  "lon": -6.0072,
+  "km": 9.0
+ },
+ {
+  "cp": "41100",
+  "municipio": "Coria del Río",
+  "lat": 37.2805,
+  "lon": -6.0523,
+  "km": 23.7
+ },
+ {
+  "cp": "41110",
+  "municipio": "Bollullos de la Mitación",
+  "lat": 37.3401,
+  "lon": -6.1372,
+  "km": 21.3
+ },
+ {
+  "cp": "41111",
+  "municipio": "Almensilla",
+  "lat": 37.3102,
+  "lon": -6.1124,
+  "km": 22.8
+ },
+ {
+  "cp": "41120",
+  "municipio": "Gelves",
+  "lat": 37.3381,
+  "lon": -6.0267,
+  "km": 17.0
+ },
+ {
+  "cp": "41130",
+  "municipio": "La Puebla del Río",
+  "lat": 37.2679,
+  "lon": -6.0626,
+  "km": 25.3
+ },
+ {
+  "cp": "41140",
+  "municipio": "Isla Mayor",
+  "lat": 37.1326,
+  "lon": -6.1656,
+  "km": 42.6
+ },
+ {
+  "cp": "41150",
+  "municipio": "Isla Mayor",
+  "lat": 37.3025,
+  "lon": -6.0734,
+  "km": 22.0
+ },
+ {
+  "cp": "41200",
+  "municipio": "Alcalá del Río",
+  "lat": 37.5178,
+  "lon": -5.9819,
+  "km": 3.5
+ },
+ {
+  "cp": "41209",
+  "municipio": "Alcalá del Río",
+  "lat": 37.5316,
+  "lon": -5.9633,
+  "km": 5.3
+ },
+ {
+  "cp": "41210",
+  "municipio": "Guillena",
+  "lat": 37.5434,
+  "lon": -6.0562,
+  "km": 9.1
+ },
+ {
+  "cp": "41218",
+  "municipio": "Guillena",
+  "lat": 37.5137,
+  "lon": -6.0263,
+  "km": 5.0
+ },
+ {
+  "cp": "41219",
+  "municipio": "Guillena",
+  "lat": 37.5782,
+  "lon": -6.1066,
+  "km": 15.0
+ },
+ {
+  "cp": "41220",
+  "municipio": "Burguillos",
+  "lat": 37.5859,
+  "lon": -5.9691,
+  "km": 11.1
+ },
+ {
+  "cp": "41230",
+  "municipio": "Castilblanco de los Arroyos",
+  "lat": 37.6758,
+  "lon": -5.9889,
+  "km": 21.0
+ },
+ {
+  "cp": "41240",
+  "municipio": "Almadén de la Plata",
+  "lat": 37.8722,
+  "lon": -6.0808,
+  "km": 43.8
+ },
+ {
+  "cp": "41250",
+  "municipio": "El Real de la Jara",
+  "lat": 37.95,
+  "lon": -6.15,
+  "km": 53.6
+ },
+ {
+  "cp": "41300",
+  "municipio": "La Rinconada",
+  "lat": 37.4827,
+  "lon": -5.9288,
+  "km": 4.7
+ },
+ {
+  "cp": "41309",
+  "municipio": "La Rinconada",
+  "lat": 37.4873,
+  "lon": -5.9814,
+  "km": 0.1
+ },
+ {
+  "cp": "41310",
+  "municipio": "Brenes",
+  "lat": 37.5491,
+  "lon": -5.8709,
+  "km": 12.0
+ },
+ {
+  "cp": "41318",
+  "municipio": "Villaverde del Río",
+  "lat": 37.5892,
+  "lon": -5.8744,
+  "km": 14.8
+ },
+ {
+  "cp": "41319",
+  "municipio": "Alcalá del Río",
+  "lat": 37.5736,
+  "lon": -5.9159,
+  "km": 11.3
+ },
+ {
+  "cp": "41320",
+  "municipio": "Cantillana",
+  "lat": 37.6104,
+  "lon": -5.8244,
+  "km": 19.5
+ },
+ {
+  "cp": "41330",
+  "municipio": "Tocina",
+  "lat": 37.5919,
+  "lon": -5.7323,
+  "km": 24.9
+ },
+ {
+  "cp": "41339",
+  "municipio": "Carmona",
+  "lat": 37.5803,
+  "lon": -5.6685,
+  "km": 29.5
+ },
+ {
+  "cp": "41340",
+  "municipio": "Tocina",
+  "lat": 37.6088,
+  "lon": -5.7345,
+  "km": 25.7
+ },
+ {
+  "cp": "41350",
+  "municipio": "Villanueva del Río y Minas",
+  "lat": 37.655,
+  "lon": -5.7137,
+  "km": 30.1
+ },
+ {
+  "cp": "41359",
+  "municipio": "Villanueva del Río y Minas",
+  "lat": 37.6269,
+  "lon": -5.6897,
+  "km": 30.1
+ },
+ {
+  "cp": "41360",
+  "municipio": "El Pedroso",
+  "lat": 37.8247,
+  "lon": -5.8139,
+  "km": 40.4
+ },
+ {
+  "cp": "41370",
+  "municipio": "Cazalla de la Sierra",
+  "lat": 37.9667,
+  "lon": -5.8444,
+  "km": 54.7
+ },
+ {
+  "cp": "41380",
+  "municipio": "Alanís",
+  "lat": 38.0333,
+  "lon": -5.7167,
+  "km": 65.1
+ },
+ {
+  "cp": "41388",
+  "municipio": "San Nicolás del Puerto",
+  "lat": 38.0,
+  "lon": -5.65,
+  "km": 64.1
+ },
+ {
+  "cp": "41389",
+  "municipio": "San Nicolás del Puerto",
+  "lat": 37.9667,
+  "lon": -5.6,
+  "km": 63.1
+ },
+ {
+  "cp": "41390",
+  "municipio": "Guadalcanal",
+  "lat": 38.0927,
+  "lon": -5.8176,
+  "km": 68.9
+ },
+ {
+  "cp": "41400",
+  "municipio": "Écija",
+  "lat": 37.5422,
+  "lon": -5.0826,
+  "km": 79.5
+ },
+ {
+  "cp": "41409",
+  "municipio": "Écija",
+  "lat": 37.5401,
+  "lon": -5.1236,
+  "km": 75.9
+ },
+ {
+  "cp": "41410",
+  "municipio": "Carmona",
+  "lat": 37.4706,
+  "lon": -5.6474,
+  "km": 29.6
+ },
+ {
+  "cp": "41420",
+  "municipio": "Fuentes de Andalucía",
+  "lat": 37.4641,
+  "lon": -5.3461,
+  "km": 56.1
+ },
+ {
+  "cp": "41429",
+  "municipio": "La Campana",
+  "lat": 37.5688,
+  "lon": -5.4277,
+  "km": 49.7
+ },
+ {
+  "cp": "41430",
+  "municipio": "La Luisiana",
+  "lat": 37.5267,
+  "lon": -5.2492,
+  "km": 64.8
+ },
+ {
+  "cp": "41439",
+  "municipio": "Cañada Rosal",
+  "lat": 37.5983,
+  "lon": -5.2094,
+  "km": 69.2
+ },
+ {
+  "cp": "41440",
+  "municipio": "Lora del Río",
+  "lat": 37.6715,
+  "lon": -5.5082,
+  "km": 46.5
+ },
+ {
+  "cp": "41449",
+  "municipio": "Alcolea del Río",
+  "lat": 37.6151,
+  "lon": -5.6669,
+  "km": 31.2
+ },
+ {
+  "cp": "41450",
+  "municipio": "Constantina",
+  "lat": 37.8616,
+  "lon": -5.6266,
+  "km": 52.1
+ },
+ {
+  "cp": "41460",
+  "municipio": "Las Navas de la Concepción",
+  "lat": 37.9333,
+  "lon": -5.4667,
+  "km": 67.2
+ },
+ {
+  "cp": "41470",
+  "municipio": "Peñaflor",
+  "lat": 37.709,
+  "lon": -5.3453,
+  "km": 61.3
+ },
+ {
+  "cp": "41479",
+  "municipio": "La Puebla de los Infantes",
+  "lat": 37.7809,
+  "lon": -5.3884,
+  "km": 61.6
+ },
+ {
+  "cp": "41500",
+  "municipio": "Alcalá de Guadaíra",
+  "lat": 37.3379,
+  "lon": -5.8395,
+  "km": 20.8
+ },
+ {
+  "cp": "41510",
+  "municipio": "Mairena del Alcor",
+  "lat": 37.373,
+  "lon": -5.7495,
+  "km": 24.1
+ },
+ {
+  "cp": "41520",
+  "municipio": "El Viso del Alcor",
+  "lat": 37.3911,
+  "lon": -5.7199,
+  "km": 25.4
+ },
+ {
+  "cp": "41530",
+  "municipio": "Morón de la Frontera",
+  "lat": 37.1213,
+  "lon": -5.4949,
+  "km": 59.2
+ },
+ {
+  "cp": "41540",
+  "municipio": "La Puebla de Cazalla",
+  "lat": 37.2215,
+  "lon": -5.3115,
+  "km": 66.2
+ },
+ {
+  "cp": "41550",
+  "municipio": "Aguadulce",
+  "lat": 37.2832,
+  "lon": -5.0635,
+  "km": 84.2
+ },
+ {
+  "cp": "41560",
+  "municipio": "Estepa",
+  "lat": 37.2945,
+  "lon": -4.8531,
+  "km": 102.0
+ },
+ {
+  "cp": "41563",
+  "municipio": "Écija",
+  "lat": 37.3115,
+  "lon": -4.8982,
+  "km": 97.7
+ },
+ {
+  "cp": "41564",
+  "municipio": "Lora de Estepa",
+  "lat": 37.2693,
+  "lon": -4.8276,
+  "km": 104.8
+ },
+ {
+  "cp": "41565",
+  "municipio": "Los Corrales",
+  "lat": 37.252,
+  "lon": -4.9154,
+  "km": 97.8
+ },
+ {
+  "cp": "41566",
+  "municipio": "Pedrera",
+  "lat": 37.2257,
+  "lon": -4.8958,
+  "km": 100.3
+ },
+ {
+  "cp": "41567",
+  "municipio": "Herrera",
+  "lat": 37.3629,
+  "lon": -4.8476,
+  "km": 101.1
+ },
+ {
+  "cp": "41568",
+  "municipio": "El Rubio",
+  "lat": 37.3546,
+  "lon": -4.9894,
+  "km": 88.9
+ },
+ {
+  "cp": "41569",
+  "municipio": "Marinaleda",
+  "lat": 37.3748,
+  "lon": -4.9496,
+  "km": 92.0
+ },
+ {
+  "cp": "41570",
+  "municipio": "Badolatosa",
+  "lat": 37.3072,
+  "lon": -4.673,
+  "km": 117.3
+ },
+ {
+  "cp": "41580",
+  "municipio": "Casariche",
+  "lat": 37.2935,
+  "lon": -4.76,
+  "km": 110.0
+ },
+ {
+  "cp": "41590",
+  "municipio": "La Roda de Andalucía",
+  "lat": 37.2038,
+  "lon": -4.778,
+  "km": 111.0
+ },
+ {
+  "cp": "41599",
+  "municipio": "Badolatosa",
+  "lat": 37.2594,
+  "lon": -4.7071,
+  "km": 115.4
+ },
+ {
+  "cp": "41600",
+  "municipio": "Arahal",
+  "lat": 37.1739,
+  "lon": -5.5644,
+  "km": 50.7
+ },
+ {
+  "cp": "41610",
+  "municipio": "Paradas",
+  "lat": 37.2901,
+  "lon": -5.4964,
+  "km": 48.1
+ },
+ {
+  "cp": "41620",
+  "municipio": "Marchena",
+  "lat": 37.3275,
+  "lon": -5.4166,
+  "km": 53.0
+ },
+ {
+  "cp": "41630",
+  "municipio": "La Lantejuela",
+  "lat": 37.3535,
+  "lon": -5.2248,
+  "km": 68.5
+ },
+ {
+  "cp": "41640",
+  "municipio": "Osuna",
+  "lat": 37.2371,
+  "lon": -5.1063,
+  "km": 82.2
+ },
+ {
+  "cp": "41650",
+  "municipio": "El Saucejo",
+  "lat": 37.0706,
+  "lon": -5.0968,
+  "km": 90.9
+ },
+ {
+  "cp": "41657",
+  "municipio": "Los Corrales",
+  "lat": 37.0991,
+  "lon": -4.9837,
+  "km": 98.2
+ },
+ {
+  "cp": "41658",
+  "municipio": "Martín de la Jara",
+  "lat": 37.1087,
+  "lon": -4.9635,
+  "km": 99.4
+ },
+ {
+  "cp": "41659",
+  "municipio": "El Saucejo",
+  "lat": 37.0686,
+  "lon": -5.1021,
+  "km": 90.6
+ },
+ {
+  "cp": "41660",
+  "municipio": "Villanueva de San Juan",
+  "lat": 37.0495,
+  "lon": -5.1754,
+  "km": 86.3
+ },
+ {
+  "cp": "41661",
+  "municipio": "Algámitas",
+  "lat": 37.0152,
+  "lon": -5.1495,
+  "km": 90.4
+ },
+ {
+  "cp": "41670",
+  "municipio": "Pruna",
+  "lat": 36.9725,
+  "lon": -5.2213,
+  "km": 88.3
+ },
+ {
+  "cp": "41700",
+  "municipio": "Dos Hermanas",
+  "lat": 37.2829,
+  "lon": -5.9209,
+  "km": 23.3
+ },
+ {
+  "cp": "41701",
+  "municipio": "Dos Hermanas",
+  "lat": 37.2832,
+  "lon": -5.9264,
+  "km": 23.1
+ },
+ {
+  "cp": "41702",
+  "municipio": "Dos Hermanas",
+  "lat": 37.2794,
+  "lon": -5.9151,
+  "km": 23.8
+ },
+ {
+  "cp": "41703",
+  "municipio": "Dos Hermanas",
+  "lat": 37.2795,
+  "lon": -5.9311,
+  "km": 23.5
+ },
+ {
+  "cp": "41704",
+  "municipio": "Dos Hermanas",
+  "lat": 37.294,
+  "lon": -5.9281,
+  "km": 21.9
+ },
+ {
+  "cp": "41710",
+  "municipio": "Utrera",
+  "lat": 37.1853,
+  "lon": -5.7811,
+  "km": 37.9
+ },
+ {
+  "cp": "41719",
+  "municipio": "Utrera",
+  "lat": 37.0615,
+  "lon": -5.8047,
+  "km": 49.8
+ },
+ {
+  "cp": "41720",
+  "municipio": "Utrera",
+  "lat": 37.1618,
+  "lon": -5.9243,
+  "km": 36.5
+ },
+ {
+  "cp": "41727",
+  "municipio": "Utrera",
+  "lat": 37.1038,
+  "lon": -5.9178,
+  "km": 42.9
+ },
+ {
+  "cp": "41728",
+  "municipio": "Dos Hermanas",
+  "lat": 37.1582,
+  "lon": -5.9442,
+  "km": 36.7
+ },
+ {
+  "cp": "41730",
+  "municipio": "Las Cabezas de San Juan",
+  "lat": 37.021,
+  "lon": -5.9318,
+  "km": 52.0
+ },
+ {
+  "cp": "41731",
+  "municipio": "Las Cabezas de San Juan",
+  "lat": 36.9968,
+  "lon": -6.0009,
+  "km": 54.5
+ },
+ {
+  "cp": "41740",
+  "municipio": "Lebrija",
+  "lat": 36.9192,
+  "lon": -6.0761,
+  "km": 63.6
+ },
+ {
+  "cp": "41749",
+  "municipio": "El Cuervo de Sevilla",
+  "lat": 36.853,
+  "lon": -6.0378,
+  "km": 70.6
+ },
+ {
+  "cp": "41750",
+  "municipio": "Los Molares",
+  "lat": 37.1563,
+  "lon": -5.7198,
+  "km": 43.4
+ },
+ {
+  "cp": "41760",
+  "municipio": "El Coronil",
+  "lat": 37.0789,
+  "lon": -5.6346,
+  "km": 54.8
+ },
+ {
+  "cp": "41770",
+  "municipio": "Montellano",
+  "lat": 36.9943,
+  "lon": -5.5712,
+  "km": 65.7
+ },
+ {
+  "cp": "41780",
+  "municipio": "Coripe",
+  "lat": 36.9736,
+  "lon": -5.4404,
+  "km": 74.5
+ },
+ {
+  "cp": "41800",
+  "municipio": "Sanlúcar la Mayor",
+  "lat": 37.3871,
+  "lon": -6.2011,
+  "km": 22.3
+ },
+ {
+  "cp": "41804",
+  "municipio": "Olivares",
+  "lat": 37.4184,
+  "lon": -6.1559,
+  "km": 17.1
+ },
+ {
+  "cp": "41805",
+  "municipio": "Benacazón",
+  "lat": 37.3529,
+  "lon": -6.1966,
+  "km": 24.1
+ },
+ {
+  "cp": "41806",
+  "municipio": "Umbrete",
+  "lat": 37.3694,
+  "lon": -6.1587,
+  "km": 20.3
+ },
+ {
+  "cp": "41807",
+  "municipio": "Espartinas",
+  "lat": 37.3811,
+  "lon": -6.1269,
+  "km": 17.4
+ },
+ {
+  "cp": "41808",
+  "municipio": "Villanueva del Ariscal",
+  "lat": 37.3962,
+  "lon": -6.1408,
+  "km": 17.3
+ },
+ {
+  "cp": "41809",
+  "municipio": "Albaida del Aljarafe",
+  "lat": 37.4235,
+  "lon": -6.1667,
+  "km": 17.8
+ },
+ {
+  "cp": "41810",
+  "municipio": "Castilleja del Campo",
+  "lat": 37.3863,
+  "lon": -6.3344,
+  "km": 33.1
+ },
+ {
+  "cp": "41820",
+  "municipio": "Carrión de los Céspedes",
+  "lat": 37.3701,
+  "lon": -6.3292,
+  "km": 33.3
+ },
+ {
+  "cp": "41830",
+  "municipio": "Huévar del Aljarafe",
+  "lat": 37.5255,
+  "lon": -6.2729,
+  "km": 26.0
+ },
+ {
+  "cp": "41840",
+  "municipio": "Pilas",
+  "lat": 37.3035,
+  "lon": -6.3015,
+  "km": 34.8
+ },
+ {
+  "cp": "41849",
+  "municipio": "Aznalcázar",
+  "lat": 37.3042,
+  "lon": -6.2496,
+  "km": 31.2
+ },
+ {
+  "cp": "41850",
+  "municipio": "Villamanrique de la Condesa",
+  "lat": 37.2448,
+  "lon": -6.3066,
+  "km": 39.3
+ },
+ {
+  "cp": "41860",
+  "municipio": "Gerena",
+  "lat": 37.5311,
+  "lon": -6.1557,
+  "km": 16.1
+ },
+ {
+  "cp": "41870",
+  "municipio": "Aznalcóllar",
+  "lat": 37.5191,
+  "lon": -6.2699,
+  "km": 25.7
+ },
+ {
+  "cp": "41880",
+  "municipio": "El Ronquillo",
+  "lat": 37.4539,
+  "lon": -6.1299,
+  "km": 13.6
+ },
+ {
+  "cp": "41888",
+  "municipio": "San Nicolás del Puerto",
+  "lat": 37.6255,
+  "lon": -6.1725,
+  "km": 22.8
+ },
+ {
+  "cp": "41889",
+  "municipio": "El Castillo de las Guardas",
+  "lat": 37.6715,
+  "lon": -6.2407,
+  "km": 30.7
+ },
+ {
+  "cp": "41890",
+  "municipio": "El Castillo de las Guardas",
+  "lat": 37.7347,
+  "lon": -6.3814,
+  "km": 44.7
+ },
+ {
+  "cp": "41897",
+  "municipio": "El Madroño",
+  "lat": 37.6462,
+  "lon": -6.5123,
+  "km": 50.0
+ },
+ {
+  "cp": "41898",
+  "municipio": "El Madroño",
+  "lat": 37.68,
+  "lon": -6.4196,
+  "km": 44.2
+ },
+ {
+  "cp": "41899",
+  "municipio": "El Castillo de las Guardas",
+  "lat": 37.7274,
+  "lon": -6.3101,
+  "km": 39.4
+ },
+ {
+  "cp": "41900",
+  "municipio": "Camas",
+  "lat": 37.3998,
+  "lon": -6.0349,
+  "km": 10.7
+ },
+ {
+  "cp": "41907",
+  "municipio": "Valencina de la Concepción",
+  "lat": 37.4162,
+  "lon": -6.0742,
+  "km": 11.3
+ },
+ {
+  "cp": "41908",
+  "municipio": "Castilleja de Guzmán",
+  "lat": 37.4096,
+  "lon": -6.0551,
+  "km": 10.7
+ },
+ {
+  "cp": "41909",
+  "municipio": "Salteras",
+  "lat": 37.4191,
+  "lon": -6.1106,
+  "km": 13.6
+ },
+ {
+  "cp": "41910",
+  "municipio": "Camas",
+  "lat": 37.3976,
+  "lon": -6.0527,
+  "km": 11.7
+ },
+ {
+  "cp": "41920",
+  "municipio": "San Juan de Aznalfarache",
+  "lat": 37.3581,
+  "lon": -6.0373,
+  "km": 15.1
+ },
+ {
+  "cp": "41927",
+  "municipio": "Mairena del Aljarafe",
+  "lat": 37.3446,
+  "lon": -6.0639,
+  "km": 17.4
+ },
+ {
+  "cp": "41928",
+  "municipio": "Palomares del Río",
+  "lat": 37.3222,
+  "lon": -6.0586,
+  "km": 19.5
+ },
+ {
+  "cp": "41930",
+  "municipio": "Bormujos",
+  "lat": 37.3715,
+  "lon": -6.0723,
+  "km": 15.1
+ },
+ {
+  "cp": "41940",
+  "municipio": "Tomares",
+  "lat": 37.3809,
+  "lon": -6.0423,
+  "km": 12.9
+ },
+ {
+  "cp": "41950",
+  "municipio": "Castilleja de la Cuesta",
+  "lat": 37.3859,
+  "lon": -6.0526,
+  "km": 12.8
+ },
+ {
+  "cp": "41960",
+  "municipio": "Gines",
+  "lat": 37.3867,
+  "lon": -6.078,
+  "km": 14.0
+ },
+ {
+  "cp": "41970",
+  "municipio": "Santiponce",
+  "lat": 37.4356,
+  "lon": -6.0425,
+  "km": 7.8
+ },
+ {
+  "cp": "41980",
+  "municipio": "La Algaba",
+  "lat": 37.4625,
+  "lon": -6.0127,
+  "km": 3.8
+ },
+ {
+  "cp": "41989",
+  "municipio": "La Algaba",
+  "lat": 37.4739,
+  "lon": -6.0038,
+  "km": 2.4
+ }
+]
