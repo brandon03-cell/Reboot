@@ -36,7 +36,7 @@ export function Footer() {
         <div className="mx-auto flex max-w-6xl flex-col gap-1.5 px-5 py-5 text-sm text-mute md:flex-row md:justify-between">
           <p>© {new Date().getFullYear()} Reboot, nombre comercial de un autónomo.</p>
           <p>
-            Proyecto de clase (IPE, 2º DAW, CEI Sevilla). Teléfono y correo inventados.
+            Proyecto de clase de IPE. Nombre, teléfono y correo inventados.
             {MODO_DEMO && ' Web en modo demo: los pedidos se guardan solo en tu navegador.'} Códigos postales de GeoNames (CC BY 4.0).
           </p>
         </div>

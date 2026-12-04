@@ -124,7 +124,7 @@ export function Panorama360({ onAbrir }: { onAbrir: (id: string) => void }) {
   return (
     <section className="mx-auto mt-24 max-w-6xl px-5">
       <h2 className="display text-[2rem]">Mira alrededor</h2>
-      <p className="mt-2 max-w-2xl text-bone/75">Arrastra para girar y toca un equipo para ver su ficha. La tienda es virtual (el taller de verdad está en mi casa), pero los equipos son los que hay.</p>
+      <p className="mt-2 max-w-2xl text-bone/75">Arrastra para girar y toca un equipo para ver su ficha. La tienda es virtual (el taller de verdad es más pequeño), pero los equipos son los que hay.</p>
       <div ref={caja} className="relative mt-6 h-[70svh] min-h-[420px] overflow-hidden rounded-xl border hairline bg-ink-2">
         <ModelBoundary>
           <Canvas camera={{ fov: 75, near: 0.001, far: 100, position: [0, 0, 0.01] }} dpr={[1, 2]}>

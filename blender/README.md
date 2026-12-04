@@ -320,7 +320,7 @@ etiquetas estan copiados a mano en `EQUIPOS` de `tienda_texturas.py`: si cambia 
   de los carteles); `u` crece hacia la derecha (giro horario visto desde arriba), de modo que `u = 0.25` mira al fondo
   (+Y, neon y taller), `u = 0.75` a la calle (-Y) y `u = 0` / `1` a las estanterias (-X). `v = 0` es el cenit y `v = 1` el suelo.
   `inicio` es donde debe empezar mirando el visor.
-- Comprobacion visual de los puntos: `blender/renders/tienda_final_hotspots_debug.png` y `tienda_pano_hotspots_debug.jpg`.
+- Comprobacion visual de los puntos: `tienda_render.py` genera `blender/renders/tienda_final_hotspots_debug.png` y `tienda_pano_hotspots_debug.jpg` (no se suben al repo).
 
 ### Creditos de los recursos
 

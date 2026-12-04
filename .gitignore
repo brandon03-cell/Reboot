@@ -9,3 +9,5 @@ __pycache__
 _*.mjs
 blender/assets/
 blender/renders/tienda_tmp/
+blender/renders/*_debug.*
+*.tsbuildinfo
