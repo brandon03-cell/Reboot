@@ -1,6 +1,9 @@
 # Reboot · web
 
-Web de **Reboot**, el servicio que le da una segunda vida a ordenadores lentos (proyecto de IPE, 2º DAW, CEI Sevilla).
+Web de **Reboot**, el servicio que le da una segunda vida a ordenadores lentos con Linux y recogida a domicilio. Es un proyecto de clase de IPE (Itinerario Personal para la Empleabilidad).
+
+- Web publicada: https://reboot-eight-eta.vercel.app
+- Plan de empresa (12 apartados): [docs/Plan de empresa Reboot.pdf](docs/Plan%20de%20empresa%20Reboot.pdf)
 
 Tecnologías: React 19 + Vite + TypeScript, Tailwind CSS 4, GSAP (ScrollTrigger) + Lenis para el scroll, Motion (Framer Motion) para las transiciones, Three.js con React Three Fiber, drei y postprocesado para las escenas 3D, modelos hechos en Blender (`blender/`) y Supabase como backend.
 
@@ -47,6 +50,9 @@ src/
 public/models/  modelos .glb exportados desde Blender
 blender/        scripts de Python para regenerar los modelos
 supabase/       esquema de la base de datos
+docs/           plan de empresa en PDF
 ```
 
-Los datos de contacto que salen en la web son inventados.
+La escena de la tienda (`blender/tienda.blend`, unos 60 MB) es el interior de una tienda imaginada. De ella salen el recorrido y la vista 360 de `public/tienda/`.
+
+El nombre, la edad y los datos de contacto que salen en la web son inventados.

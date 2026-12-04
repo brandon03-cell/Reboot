@@ -3,11 +3,11 @@ import { PageHero } from '../components/Fx'
 import { RECOGIDA, eur } from '../lib/precios'
 
 const LOG: { cmd: string; out: string }[] = [
-  { cmd: 'whoami', out: 'brandon, 18 años, La Rinconada (Sevilla)' },
-  { cmd: 'cat estudios.txt', out: '2º de DAW en el CEI de Sevilla. Esta web la he programado yo.' },
+  { cmd: 'whoami', out: 'branson david, 24 años, Sevilla' },
+  { cmd: 'cat estudios.txt', out: 'Desarrollo de aplicaciones web. Esta web la he programado yo.' },
   { cmd: 'history | grep portatil', out: 'desmontar el portátil de casa y volver a montarlo (casi a la primera)' },
   { cmd: 'ls distros_probadas/', out: 'ubuntu  mint  zorin  xubuntu  fedora  arch (mejor no preguntes)' },
-  { cmd: 'sudo reboot', out: 'Reboot: arreglar ordenadores en vez de tirarlos. Empezando por los de mi pueblo.' },
+  { cmd: 'sudo reboot', out: 'Reboot: arreglar ordenadores en vez de tirarlos. Empezando por los de la zona.' },
 ]
 
 const NO_HAGO = [
@@ -26,7 +26,7 @@ export default function Nosotros() {
       <section className="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-[1.1fr_1fr] md:items-start">
         <div className="grid gap-5 text-lg text-bone/85 md:text-xl">
           <p>
-            Soy Brandon, tengo 18 años y estudio 2º de DAW en Sevilla. Empecé desmontando el portátil de casa (lo volví a montar casi a la primera) y desde entonces le pongo Linux a todo lo que pillo. Reboot es mi taller, en mi casa de La Rinconada. Lo que no me entra en la cabeza es que se tiren ordenadores que funcionan.
+            Soy Branson David, tengo 24 años y me dedico al desarrollo web y a la informática. Empecé desmontando el portátil de casa (lo volví a montar casi a la primera) y desde entonces le pongo Linux a todo lo que pillo. Reboot es mi taller de La Rinconada. Lo que no me entra en la cabeza es que se tiren ordenadores que funcionan.
           </p>
           <p>
             Si el tuyo tiene arreglo, lo arreglo. Si no, te lo digo antes de cobrarte nada y lo llevo al punto limpio con el disco borrado. Tus archivos los copio solo para pasártelos al sistema nuevo y, cuando el equipo vuelve a tu casa, borro esa copia. Y los precios los ves antes: todo con IVA y presupuesto cerrado antes de tocar un tornillo.
@@ -35,7 +35,7 @@ export default function Nosotros() {
 
         {/* terminal: se lee entera, sin trucos de scroll */}
         <div className="scanlines relative overflow-hidden rounded-lg border border-phos/25 bg-[#020403]">
-          <p className="border-b border-white/10 px-4 py-2.5 font-mono text-sm text-mute">brandon@taller: ~</p>
+          <p className="border-b border-white/10 px-4 py-2.5 font-mono text-sm text-mute">branson@taller: ~</p>
           <div className="relative z-10 p-5 font-mono text-[0.95rem] md:text-base">
             {LOG.map((l) => (
               <div key={l.cmd} className="mb-3">
